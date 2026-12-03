@@ -2,7 +2,7 @@
 repos:
   # Lint (auto-fixing what it can) and format Python.
   - repo: https://github.com/astral-sh/ruff-pre-commit
-    rev: v0.17.3
+    rev: v0.17.6
     hooks: [{id: ruff-check, args: [--fix]}, {id: ruff-format}]
   # Blocks commits that contain secrets such as API keys.
   - repo: https://github.com/gitleaks/gitleaks
@@ -20,5 +20,5 @@ repos:
     hooks: [{id: actionlint}]
   # Audits workflows, dependabot.yml, and this file for security issues.
   - repo: https://github.com/zizmorcore/zizmor-pre-commit
-    rev: v1.31.1
+    rev: v1.32.0
     hooks: [{id: zizmor}]
