@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.16.4](https://github.com/enricoroncuzzi/paper-watch/compare/paperwatch-v0.16.3...paperwatch-v0.16.4) (2026-12-24)
+
+
+### Bug Fixes
+
+* **deps:** bump publicsuffixlist ([#141](https://github.com/enricoroncuzzi/paper-watch/issues/141)) ([d17bf0f](https://github.com/enricoroncuzzi/paper-watch/commit/d17bf0f0706617153c4e8c1f63eeb4fc3bde1d98))
+
 ## [0.16.3](https://github.com/enricoroncuzzi/paper-watch/compare/paperwatch-v0.16.2...paperwatch-v0.16.3) (2026-12-24)
 
 
