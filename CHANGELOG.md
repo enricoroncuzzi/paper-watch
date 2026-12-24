@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.16.3](https://github.com/enricoroncuzzi/paper-watch/compare/paperwatch-v0.16.2...paperwatch-v0.16.3) (2026-12-24)
+
+
+### Bug Fixes
+
+* **deps:** replace vulnerable orjson through langgraph-sdk and langsmith updates ([#149](https://github.com/enricoroncuzzi/paper-watch/issues/149)) ([b770d91](https://github.com/enricoroncuzzi/paper-watch/commit/b770d9174faac85f15f5fcd990a099c772a14a7b))
+
 ## [0.16.2](https://github.com/enricoroncuzzi/paper-watch/compare/paperwatch-v0.16.1...paperwatch-v0.16.2) (2026-11-22)
 
 
